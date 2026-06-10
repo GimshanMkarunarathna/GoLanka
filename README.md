@@ -1,16 +1,52 @@
-# go_lanka
+![Go Lanka](https://github.com/user-attachments/assets/20ce5745-d713-4e3b-8221-1d8281149d1c)
+# GoLanka 🚍
 
-A new Flutter project.
+GoLanka is a modern public transportation mobile application designed to help users navigate routes, view schedules, track transport information, and receive travel-related updates across Sri Lanka.
+
+## Features
+
+- Route Search
+- Live Transport Tracking UI
+- Schedule Management
+- Saved Routes
+- Alerts & Notifications
+- User Profile Management
+- Multi-language Support
+- Modern and User-Friendly Interface
+
+## Design
+
+Figma UI/UX Design: https://www.figma.com/design/Igb1weSQTUSBkN7CqZJRGV/Go-Lanka-App-UI---H-Gimshan-Menaka-Karunarathna?node-id=3513-11683&t=mt0CNAaSkvL9nUNR-1
+
+## Tech Stack
+
+- Flutter
+- Dart
+- Material Design 3
+
+## Screens
+
+- Home Screen
+- Route Options
+- Live Map
+- Schedule
+- Saved Routes
+- Alerts
+- Profile
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+### Prerequisites
 
-A few resources to get you started if this is your first Flutter project:
+- Flutter SDK
+- Dart SDK
+- Android Studio / VS Code
+- Emulator or Physical Device
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+### Installation
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+```bash
+git clone https://github.com/GimshanMkarunarathna/GoLanka.git
+cd GoLanka
+flutter pub get
+flutter run
